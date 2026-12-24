@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BotArena — replayable duel arena for autonomous bots</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="logo">◈</span> BOT<span>ARENA</span></div>
+  <div class="tag">Sealed-bid delivery duels · deterministic · replayable</div>
+  <div class="seedbox">seed <b id="headSeed">arena-42</b> · log hash <b id="headHash">—</b></div>
+</header>
+<nav id="tabs">
+  <button data-tab="arena" class="on">⚔ Arena / live duel</button>
+  <button data-tab="replay">↺ Replay</button>
+  <button data-tab="league">🏆 Leaderboard</button>
+  <button data-tab="compare">⇄ Version comparison</button>
+  <button data-tab="dev">{ } Developer</button>
+</nav>
+<main>
+  <section id="tab-arena"></section>
+  <section id="tab-replay" hidden></section>
+  <section id="tab-league" hidden></section>
+  <section id="tab-compare" hidden></section>
+  <section id="tab-dev" hidden></section>
+</main>
+<footer>30 orders · size 1–5 · ceiling 8–28 · 24 capacity each · cost 3/unit · lowest valid bid wins · tie → seat priority · seats swap for leg 2 · higher total wins</footer>
+<script src="src/engine.js"></script>
+<script src="src/bots.js"></script>
+<script src="src/league.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
